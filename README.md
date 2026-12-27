@@ -36,7 +36,7 @@ Founder of **5D Labs**, an AI-native venture studio. I design and build **AI age
 ## Featured projects
 
 <div align="center">
-<a href="https://github.com/5dlabs/kilne.ai"><img src="./assets/focus-cards.svg" width="900" alt="Kilne — spatial control plane for coding agents; CTO — self-hosted AI engineering platform; DeepBassCore — C++20 / JUCE 8 VST3 synth" /></a>
+<img src="./assets/focus-cards.svg" width="900" alt="Kilne — spatial control plane for coding agents; CTO — self-hosted AI engineering platform; DeepBassCore — C++20 / JUCE 8 VST3 synth" />
 </div>
 
 - **[Kilne](https://github.com/5dlabs/kilne.ai)** — Voice-first spatial control plane for coding agents across **AR, VR (Meta Quest), mobile, desktop, and web**. Start a thread at your desk, approve the next step from a headset or phone. [kilne.ai](https://kilne.ai)
