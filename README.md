@@ -56,4 +56,14 @@ Founder of **5D Labs**, an AI-native venture studio. I design and build **AI age
 
 `Spatial Computing` · `AR / VR` · `AI Agents` · `Kubernetes` · `GitOps` · `Cloud Infrastructure` · `Rust` · `Go` · `TypeScript` · `C++20` · `DSP` · `JUCE`
 
-SNAKE_PLACEHOLDER
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Contributions
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaseonedge/kaseonedge/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kaseonedge/kaseonedge/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/kaseonedge/kaseonedge/output/github-contribution-grid-snake.svg" width="860" />
+</picture>
+</div>
