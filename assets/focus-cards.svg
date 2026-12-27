@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-labelledby="t">
+  <title id="t">Kilne, CTO and DeepBassCore</title>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0820"/>
+      <stop offset="1" stop-color="#080512"/>
+    </linearGradient>
+    <linearGradient id="a1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="a2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#f0289b"/>
+    </linearGradient>
+    <linearGradient id="a3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f0289b"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .dot { animation: blink 2.8s ease-in-out infinite; }
+      .dot2 { animation: blink 2.8s ease-in-out 0.9s infinite; }
+      .dot3 { animation: blink 2.8s ease-in-out 1.8s infinite; }
+      @keyframes blink { 0%,100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .ring { transform-origin: 62px 52px; animation: r 14s linear infinite; }
+      @keyframes r { to { transform: rotate(360deg); } }
+      .bar { animation: eq 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+      .b2 { animation-delay: 0.2s; } .b3 { animation-delay: 0.45s; } .b4 { animation-delay: 0.1s; } .b5 { animation-delay: 0.6s; }
+      @keyframes eq { 0%,100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+      .node { animation: blink 3.2s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .dot,.dot2,.dot3,.ring,.bar,.node { animation: none; } }
+    </style>
+  </defs>
+
+  <!-- Kilne -->
+  <g>
+    <rect x="1" y="1" width="290" height="174" rx="14" fill="url(#card)" stroke="#2a1b4d"/>
+    <rect x="1" y="1" width="290" height="3" rx="1.5" fill="url(#a1)"/>
+    <g fill="none" stroke="#67e8f9" stroke-width="1.2">
+      <g class="ring"><ellipse cx="62" cy="52" rx="22" ry="8" transform="rotate(-20 62 52)" stroke-opacity="0.8"/><circle cx="41" cy="58" r="2" fill="#22d3ee" stroke="none" transform="rotate(-20 62 52)"/></g>
+      <polygon points="62,40 73,46 62,52 51,46" stroke="#e0f2fe"/>
+      <polygon points="51,46 62,52 62,64 51,58" stroke="#e0f2fe"/>
+      <polygon points="73,46 62,52 62,64 73,58" stroke="#e0f2fe"/>
+    </g>
+    <text class="sans" x="98" y="50" font-size="20" font-weight="700" fill="#f1f5f9">Kilne</text>
+    <text class="mono" x="98" y="68" font-size="10.5" fill="#67e8f9" letter-spacing="1">SPATIAL · AR / VR</text>
+    <text class="sans" x="22" y="104" font-size="13.5" fill="#cbd5e1">Voice-first spatial control plane</text>
+    <text class="sans" x="22" y="124" font-size="13.5" fill="#cbd5e1">for coding agents</text>
+    <text class="mono" x="22" y="154" font-size="10.5" fill="#94a3b8">AR · VR · Quest · Mobile · Web</text>
+    <circle class="dot" cx="270" cy="24" r="3" fill="#22d3ee"/>
+  </g>
+
+  <!-- CTO -->
+  <g transform="translate(304 0)">
+    <rect x="1" y="1" width="290" height="174" rx="14" fill="url(#card)" stroke="#2a1b4d"/>
+    <rect x="1" y="1" width="290" height="3" rx="1.5" fill="url(#a2)"/>
+    <g stroke="#d8b4fe" stroke-width="1.2" fill="#0d0820">
+      <line x1="62" y1="52" x2="44" y2="38"/><line x1="62" y1="52" x2="82" y2="40"/><line x1="62" y1="52" x2="46" y2="68"/><line x1="62" y1="52" x2="80" y2="66"/>
+      <circle class="node" cx="44" cy="38" r="4"/><circle cx="82" cy="40" r="4"/><circle cx="46" cy="68" r="4"/><circle class="node" cx="80" cy="66" r="4"/>
+      <circle cx="62" cy="52" r="7" fill="#a855f7" stroke="#ddd6fe"/>
+    </g>
+    <text class="sans" x="98" y="50" font-size="20" font-weight="700" fill="#f1f5f9">CTO</text>
+    <text class="mono" x="98" y="68" font-size="10.5" fill="#d8b4fe" letter-spacing="1">AI AGENT PLATFORM</text>
+    <text class="sans" x="22" y="104" font-size="13.5" fill="#cbd5e1">Self-hosted AI engineering</text>
+    <text class="sans" x="22" y="124" font-size="13.5" fill="#cbd5e1">platform at 5D Labs</text>
+    <text class="mono" x="22" y="154" font-size="10.5" fill="#94a3b8">Rust · Kubernetes · GitOps</text>
+    <circle class="dot2" cx="270" cy="24" r="3" fill="#c084fc"/>
+  </g>
+
+  <!-- DeepBassCore -->
+  <g transform="translate(608 0)">
+    <rect x="1" y="1" width="290" height="174" rx="14" fill="url(#card)" stroke="#2a1b4d"/>
+    <rect x="1" y="1" width="290" height="3" rx="1.5" fill="url(#a3)"/>
+    <g fill="#fb7185">
+      <rect class="bar" x="42" y="40" width="5" height="26" rx="2"/>
+      <rect class="bar b2" x="50" y="34" width="5" height="32" rx="2" fill="#f0289b"/>
+      <rect class="bar b3" x="58" y="44" width="5" height="22" rx="2"/>
+      <rect class="bar b4" x="66" y="30" width="5" height="36" rx="2" fill="#fbbf24"/>
+      <rect class="bar b5" x="74" y="42" width="5" height="24" rx="2" fill="#f0289b"/>
+    </g>
+    <text class="sans" x="98" y="50" font-size="20" font-weight="700" fill="#f1f5f9">DeepBassCore</text>
+    <text class="mono" x="98" y="68" font-size="10.5" fill="#fda4af" letter-spacing="1">AUDIO · DSP</text>
+    <text class="sans" x="22" y="104" font-size="13.5" fill="#cbd5e1">Deep-bass synthesizer for</text>
+    <text class="sans" x="22" y="124" font-size="13.5" fill="#cbd5e1">Ableton Live, by Edge Kase</text>
+    <text class="mono" x="22" y="154" font-size="10.5" fill="#94a3b8">C++20 · JUCE 8 · VST3</text>
+    <circle class="dot3" cx="270" cy="24" r="3" fill="#fb7185"/>
+  </g>
+</svg>
